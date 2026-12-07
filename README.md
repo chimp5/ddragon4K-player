@@ -1,5 +1,7 @@
 # Double Dragon 4K Player
 
+**A chimp5 × Claude release.** Made by [chimp5](https://github.com/chimp5) together with Claude, Anthropic's AI.
+
 A standalone Windows player for the 1987 Technos arcade game **Double Dragon** (US set, MAME name `ddragonu`), built for
 **true 4K widescreen**:
 
@@ -150,6 +152,7 @@ This plays 12,000 frames with random inputs, once with each setting of the edge 
 
 ## Credits and licence
 
+- **Made by:** chimp5 and Claude (Anthropic).
 - **Code:** BSD-3-Clause.
 - **Hardware details:** from the MAME `ddragon` driver (BSD-3-Clause; Philip Bennett, Carlos A. Lozano, Rob Rosenbrock,
   Phil Stroffolino, Ernesto Corvi, David Haywood, R. Belmont).
