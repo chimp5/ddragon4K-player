@@ -20,25 +20,30 @@ This repository contains **no game data**. You need your own copy of the MAME `d
 
 ## Screenshots
 
-All three are taken in widescreen. The middle 4:3 part of each picture is exactly what the arcade shows. Everything to
-the left and right of it comes from the game's own level map.
+Taken from the current build, in widescreen. The middle 4:3 part of each picture is exactly what the arcade shows.
+Everything to the left and right of it is the real level, read from the game's own map in ROM: not stretched, mirrored
+or blurred.
 
-![Mission 1: the player fighting in the right margin at the Wanted-poster wall](screenshots/m1_fight_right_margin.png)
+![Mission 1: the opening scene, with the garage and the gang carrying Marian off](screenshots/m1_opening.png)
 
-**Mission 1, a fight in the margin.** The game has stopped the camera for the fight at the Wanted-poster wall. The
-player has walked out past the arcade's right edge and is fighting a gang member in the widescreen margin. In the
-arcade picture these two would be pinned to the right edge of the 4:3 screen.
+**Mission 1, the opening.** The garage on the left and the street on the right are in the margins. The gang carrying
+Marian off walks all the way out of the widescreen picture before the scene ends.
 
-![Mission 2: the warehouse with pipes and girders in the left margin](screenshots/m2_box_at_edge.png)
+![Mission 1: a fight at the Wanted-poster wall using the whole picture](screenshots/m1_wanted_wall_fight.png)
 
-**Mission 2, the warehouse.** The pipes, the "DANGER" wall and the red girders on the left, and the door and crates on
-the right, are the real level, read from the game's map in ROM. They are not stretched, mirrored or blurred.
+**Mission 1, the Wanted-poster wall.** The game stops the camera here until the gang is beaten. In widescreen the fight
+uses the whole picture: the player has moved out into the right margin, and the next gang member is walking in from
+the edge of the widescreen picture, not appearing from nowhere at the edge of the 4:3 view.
 
-![Mission 3: a fight on the forest bridge with trees and river in the margins](screenshots/m3_forest_rock_at_edge.png)
+![Mission 1: the alley with oil drums and a gang member lifting a drum](screenshots/m1_alley_barrel.png)
 
-**Mission 3, the forest bridge.** Abobo and a gang member on the bridge, with the trees, the river and the next
-bridge section filling both sides of the picture. Enemies and the rocks the game throws in come in from the edge of
-the widescreen picture, not the edge of the 4:3 view.
+**Mission 1, the alley.** The brick wall on the left and the broken wall on the right are in the margins, and so is
+the drum rolling in on the right.
+
+![Mission 2: a fight on the red girders in the warehouse](screenshots/m2_warehouse_fight.png)
+
+**Mission 2, the warehouse.** The hazard-striped pillar on the left and the crates on the right fill the margins while
+the fight goes on in the middle.
 
 ## Build (Windows, one click)
 
