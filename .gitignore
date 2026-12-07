@@ -1,0 +1,10 @@
+roms/*
+!roms/README.txt
+src/dddata.c
+src/dddata.h
+*.exe
+build/
+*.ini
+*.sav
+*.log
+*.bmp
