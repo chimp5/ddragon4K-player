@@ -51,7 +51,10 @@ the fight goes on in the middle.
 
 1. Download the latest release (**Releases** → Source code (zip)), or Code → Download ZIP, and extract it.
 2. Put your **`ddragonu.zip`** (the MAME ROM set, still zipped) in the **`roms`** folder.
-   A split set also works if `ddragon.zip` (the parent set) is next to it.
+   If your `ddragonu.zip` is a *split* set (small, with only a few files), it holds just the files where the US version
+   differs: put **`ddragon.zip`** (the parent set) in the `roms` folder too. A *merged* `ddragonu.zip`, or a merged
+   `ddragon.zip` (it has a `ddragonu` sub-folder inside), works on its own. If anything is missing, the build lists
+   exactly which ROMs.
 3. Double-click **`build.bat`**.
 
 The build checks every ROM against its CRC32 and embeds the ROMs into **`DoubleDragon4K.exe`**. If no C compiler is

@@ -23,7 +23,11 @@ function Find-Toolchain {
 }
 
 if (-not (Test-Path $Zip)) {
-    throw "Put the MAME 'ddragonu' ROM set at $Zip first (the zip itself, don't unpack it)."
+    # no ddragonu.zip: a merged ddragon.zip (or a zip with another name) also holds the US set, so take any zip in roms
+    $any = Get-ChildItem "roms\*.zip" -ErrorAction SilentlyContinue | Sort-Object { $_.Name -notlike "ddragon*" }, Name | Select-Object -First 1
+    if (-not $any) { throw "Put the MAME 'ddragonu' ROM set (ddragonu.zip, or a merged ddragon.zip) in the roms folder first (the zip itself, don't unpack it)." }
+    $Zip = $any.FullName
+    Write-Host "Using ROM zip $($any.Name)"
 }
 if (-not (Find-Toolchain)) {
     Write-Host "No C compiler found. Double Dragon 4K needs a free MinGW-w64 toolchain (LLVM-MinGW, about 150 MB)."
